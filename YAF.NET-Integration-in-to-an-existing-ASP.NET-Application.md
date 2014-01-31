@@ -10,7 +10,7 @@ If you want to manually integrate YAF.NET here is an very quick Guide on how to 
 
 ## Quick Guide
 
-1. Create subdirectory /**forum**/ in the root of your application.
+1) Create subdirectory /**forum**/ in the root of your application.
 
 Into this directory copy all YAF.NET Files and folders, **EXCEPT**...
 * app_data
@@ -18,9 +18,9 @@ Into this directory copy all YAF.NET Files and folders, **EXCEPT**...
 * bin
 * and all the .config files
 
-2. Copy the folders (above) into the root of your the application. 
+2) Copy the folders (above) into the root of your the application. 
 
-3. Modify the .config files and copy them to the application root directory (see below)
+3) Modify the .config files and copy them to the application root directory (see below)
 **web.config**: merge the 'recommended' web.config with your existing web.config.
 **app.config**: Set the **YAF.FileRoot**, **YAF.AppRoot** and **YAF.BaseUrlMask**. The rest should be handled by the setup application when you browse the site the first time.
 
@@ -28,7 +28,7 @@ Into this directory copy all YAF.NET Files and folders, **EXCEPT**...
 
 `<add key="YAF.AppRoot" value="~/forum" />`
 
-4. If you want the forum in your own page (e.g., masterpage) then create a page with inside the forum directory:
+4) If you want the forum in your own page (e.g., masterpage) then create a page with inside the forum directory:
 
 `<%@ Register TagPrefix="YAF" Assembly="YAF" Namespace="YAF" %>`
 
@@ -38,4 +38,8 @@ at the top and:
 
 where you want the forum to appear on your page. Otherwise, you can just use the existing default.aspx in the /forum/ directory.
 
-5. Browse to the page you just created. e.g., http://www.yourwebsite.com/forum/forumtest.aspx or http://www.yourwebsite.com/forum/ and follow any prompts as it connects to your database and displays the forum.
+5) Add a reference to each assembly below in your project.
+* YAF.dll
+* YAF.Types.dll
+
+6) Browse to the page you just created. e.g., http://www.yourwebsite.com/forum/forumtest.aspx or http://www.yourwebsite.com/forum/ and follow any prompts as it connects to your database and displays the forum.
