@@ -1,10 +1,6 @@
 If you want to integrate YAF.NET in to an existing Application there is an Sample Application available 
 
-[Download YAF.SampleWebApplication - C# Version](https://github.com/YAFNET/YAF.SampleWebApplication/releases/download/7a9ab7622ca3b983b2029fa7bbcbdf32f3f8f3d3/YAF.SampleWebApplication-v2.0-C.zip)
-
-[Download YAF.SampleWebApplication - VB.NET Version](https://github.com/YAFNET/YAF.SampleWebApplication/releases/download/7a9ab7622ca3b983b2029fa7bbcbdf32f3f8f3d3/YAF.SampleWebApplication-v2.0-VBNET.zip)
-
-This Application is a Standard Visual Studio Sample ASP.NET Application, including YAF.NET integrated as Control on a Page.
+The Application is a Standard Visual Studio Sample ASP.NET Application, including YAF.NET integrated as Control on a Page.
 
 If you want to manually integrate YAF.NET here is an very quick Guide on how to do it...
 
